@@ -26,6 +26,7 @@ Each tab is checked once for each note it comes to show: when a note is opened i
 | You switch a marked note to editing by hand | It stays in editing until the note is shown in a tab again (opened in a new tab, or left and come back to) |
 | You rename a marked note you switched to editing | It stays in editing: it is the same note |
 | You type the key into a note you are editing | Nothing now; it opens in reading view the next time |
+| You turn the plugin off and on again | Every open marked note is checked afresh and set to reading view |
 | The note is not indexed yet (first start of a vault) | The tab is checked as soon as the metadata cache has the note |
 
 The plugin never sets a tab to editing. That is why an unmarked note opened from a marked one is in reading view: the plugin leaves it alone, and the app keeps the tab's view.

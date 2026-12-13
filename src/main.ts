@@ -10,25 +10,24 @@ export default class ViewMode extends Plugin {
 	onload(): void {
 		const { workspace, metadataCache, vault } = this.app;
 		const check = (): void => this.checkTabs();
-		workspace.onLayoutReady(() => {
-			check();
-			this.registerEvent(workspace.on("file-open", check));
-			this.registerEvent(workspace.on("active-leaf-change", check));
-			this.registerEvent(workspace.on("layout-change", check));
-			this.registerEvent(
-				metadataCache.on("changed", (file) => {
-					if (this.waiting.delete(file.path)) check();
-				}),
-			);
-			// A renamed note is still the same note: keep a manual switch to editing.
-			this.registerEvent(
-				vault.on("rename", (file, oldPath) => {
-					workspace.iterateAllLeaves((leaf) => {
-						if (this.checked.get(leaf) === oldPath) this.checked.set(leaf, file.path);
-					});
-				}),
-			);
-		});
+		workspace.onLayoutReady(check);
+		this.registerEvent(workspace.on("file-open", check));
+		this.registerEvent(workspace.on("active-leaf-change", check));
+		this.registerEvent(workspace.on("layout-change", check));
+		this.registerEvent(
+			metadataCache.on("changed", (file) => {
+				if (this.waiting.delete(file.path)) check();
+			}),
+		);
+		// A renamed note is still the same note: keep a manual switch to editing.
+		this.registerEvent(
+			vault.on("rename", (file, oldPath) => {
+				if (this.waiting.delete(oldPath)) this.waiting.add(file.path);
+				workspace.iterateAllLeaves((leaf) => {
+					if (this.checked.get(leaf) === oldPath) this.checked.set(leaf, file.path);
+				});
+			}),
+		);
 	}
 
 	/**
@@ -38,7 +37,11 @@ export default class ViewMode extends Plugin {
 	private checkTabs(): void {
 		this.app.workspace.iterateAllLeaves((leaf) => {
 			const view = leaf.view;
-			if (!(view instanceof MarkdownView) || !view.file) return;
+			if (!(view instanceof MarkdownView) || !view.file) {
+				// The tab shows something else now; a note that comes back to it is checked again.
+				this.checked.delete(leaf);
+				return;
+			}
 			const path = view.file.path;
 			if (this.checked.get(leaf) === path) return;
 			const cache = this.app.metadataCache.getFileCache(view.file);

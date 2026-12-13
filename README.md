@@ -21,7 +21,7 @@ obsidianUIMode: preview
 Some notes are finished: a reference page, an archived mail, a log you only look things up in. Opening them in the editor means a stray keystroke can change them, and you see markup instead of the page. Mark those notes once and they open ready to read, wherever you open them from.
 
 - **Reading first.** A marked note opens in reading view from a link, the quick switcher, the file explorer and after a restart.
-- **Your other notes stay yours.** A note without the mark is left exactly as it opened.
+- **Your other notes stay yours.** The plugin never touches a note without the mark. (A tab keeps its view from note to note, so after a marked note the next one is in reading view too, until you switch.)
 - **Editing is one switch away.** Switch a marked note to editing and it stays there until you open the note again.
 
 ## Get started
