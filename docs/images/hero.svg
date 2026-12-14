@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12161d"/>
+      <stop offset="1" stop-color="#1a2230"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g fill="#5eead4" opacity="0.06">
+    <circle cx="1190" cy="70" r="130"/>
+    <circle cx="80" cy="600" r="100"/>
+  </g>
+
+  <!-- Title block -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <!-- open book -->
+    <g transform="translate(72,150)" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M40 16 C28 6 14 4 2 6 V58 C14 56 28 58 40 68 C52 58 66 56 78 58 V6 C66 4 52 6 40 16 Z"/>
+      <path d="M40 16 V68"/>
+    </g>
+    <text x="72" y="300" font-size="68" font-weight="700" fill="#f1f5f9">View Mode</text>
+    <text x="74" y="352" font-size="27" fill="#c3cedb">Notes you mark for reading</text>
+    <text x="74" y="388" font-size="27" fill="#c3cedb">open in reading view.</text>
+    <text x="74" y="446" font-size="19" fill="#7f8ea3">A plugin for Obsidian</text>
+  </g>
+
+  <!-- The note as written: source with the mark -->
+  <g>
+    <rect x="560" y="84" width="400" height="300" rx="14" fill="#161c26" stroke="#2c3748"/>
+    <text x="584" y="122" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#7f8ea3">Trip to Lisbon · source</text>
+    <rect x="584" y="136" width="352" height="1" fill="#2c3748"/>
+    <g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17">
+      <text x="584" y="172" fill="#7f8ea3">---</text>
+      <text x="584" y="200" fill="#7f8ea3">title: Trip to Lisbon</text>
+      <rect x="576" y="210" width="290" height="30" rx="6" fill="#5eead4" opacity="0.14"/>
+      <text x="584" y="231" fill="#5eead4">obsidianUIMode: preview</text>
+      <text x="584" y="262" fill="#7f8ea3">---</text>
+      <text x="584" y="290" fill="#5b6779"># Trip to Lisbon</text>
+      <text x="584" y="318" fill="#5b6779">## Day one</text>
+      <text x="584" y="346" fill="#5b6779">- Morning walk through **Alfama**</text>
+    </g>
+  </g>
+
+  <!-- Arrow from the mark to the result -->
+  <g fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M880 225 C960 225 990 240 990 282"/>
+    <path d="M978 270 L990 284 L1002 270"/>
+  </g>
+
+  <!-- The note as it opens: reading view -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="760" y="296" width="448" height="280" rx="14" fill="#202938" stroke="#3a4a61"/>
+    <text x="788" y="336" font-size="15" fill="#7f8ea3">Trip to Lisbon · reading view</text>
+    <!-- small book: the reading-view sign -->
+    <g transform="translate(1160,320)" fill="none" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 5 C8 2 4 1.5 1 2 V16 C4 15.5 8 16 11 19 C14 16 18 15.5 21 16 V2 C18 1.5 14 2 11 5 Z"/>
+      <path d="M11 5 V19"/>
+    </g>
+    <rect x="788" y="350" width="392" height="1" fill="#3a4a61"/>
+    <text x="788" y="396" font-size="30" font-weight="700" fill="#f1f5f9">Trip to Lisbon</text>
+    <text x="788" y="432" font-size="17" fill="#c3cedb">A finished note you only want to read.</text>
+    <text x="788" y="474" font-size="20" font-weight="700" fill="#e2e8f0">Day one</text>
+    <g font-size="17" fill="#c3cedb">
+      <circle cx="796" cy="500" r="3" fill="#7f8ea3"/>
+      <text x="812" y="506">Morning walk through <tspan font-weight="700" fill="#f1f5f9">Alfama</tspan></text>
+      <circle cx="796" cy="528" r="3" fill="#7f8ea3"/>
+      <text x="812" y="534">Lunch at the market</text>
+      <circle cx="796" cy="556" r="3" fill="#7f8ea3"/>
+      <text x="812" y="562">Tram 28 to the viewpoint</text>
+    </g>
+  </g>
+</svg>

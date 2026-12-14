@@ -1,0 +1,18 @@
+name: Idea
+description: Something that would make marked notes open better
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This plugin does one thing and has no settings. Other values (`source`, `live`), options and commands are out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you are trying to do and what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help

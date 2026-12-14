@@ -1,14 +1,20 @@
-# View Mode
+<p align="center">
+  <img src="docs/images/hero.png" alt="View Mode. Notes you mark for reading open in reading view. A note's source with the line obsidianUIMode: preview, and an arrow to the same note opened in reading view" width="100%">
+</p>
 
-Notes you mark for reading open in reading view.
+<p align="center">
+  Add one line to a note and it opens ready to read, from wherever you open it.
+</p>
 
-![One note in two panes: on the left its source with the line obsidianUIMode: preview in the frontmatter, on the right the same note as it opens, in reading view](docs/images/reading-view.png)
-
-> Version 0.1.0, not released yet: install it from source (below). Tested on desktop (Linux); not tested on mobile.
+<p align="center">
+  <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a> · no release yet
+</p>
 
 ## See it
 
-The picture above is one note, twice. On the right is how it opens: in reading view, because its frontmatter says so. On the left the same tab was switched to editing by hand, which shows the one line that does it:
+![Obsidian with one note in two panes: on the left its source with the line obsidianUIMode: preview in the frontmatter, on the right the same note as it opens, in reading view](docs/images/reading-view.png)
+
+This is one note, twice. On the right is how it opens: in reading view, because its frontmatter says so. On the left the same tab was switched to editing by hand, which shows the one line that does it:
 
 ```yaml
 ---
@@ -41,8 +47,8 @@ When a tab shows a note it did not show before, the plugin looks up that note's 
 
 ## Status and privacy
 
-Version 0.1.0 is the first version and has no release yet; see the [changelog](CHANGELOG.md). It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
+Version 0.1.0 is the first version and has no release yet: install it from source as above; see the [changelog](CHANGELOG.md). Tested on desktop (Linux); not tested on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
 
 No network access, no telemetry, no settings file. The plugin writes nothing.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)

@@ -4,7 +4,7 @@ Open an issue first for anything larger than a small fix, so we can agree on the
 
 ## Check
 
-One command runs everything a change must pass: the manifest and version rules, the build, the tests and the official Obsidian lint.
+One command runs everything a change must pass: the manifest and version rules, the build, the tests, the official Obsidian lint and a look at what ends up in `main.js`.
 
 ```bash
 npm ci
@@ -18,6 +18,8 @@ git config core.hooksPath .githooks
 ```
 
 GitHub Actions is not in use for this repository. A pull request merges on a green local run of `./scripts/check.sh`, stated in the pull request.
+
+Add a line under `[Unreleased]` in `CHANGELOG.md` for anything a user would notice. Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Rules
 
