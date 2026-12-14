@@ -34,7 +34,7 @@ Some notes are finished: a reference page, an archived mail, a log you only look
 
 1. Clone this repository and build the plugin: `npm ci && npm run build`.
 2. Copy `main.js` and `manifest.json` to `<your vault>/.obsidian/plugins/view-mode/`.
-3. Turn on **View Mode** under *Settings → Community plugins* and add `obsidianUIMode: preview` to the frontmatter of a note.
+3. In Obsidian 1.15.1 or later, turn on **View Mode** under *Settings → Community plugins* and add `obsidianUIMode: preview` to the frontmatter of a note.
 
 There are no settings and no commands. The key is case-sensitive and `preview` is the only value the plugin acts on.
 
@@ -47,7 +47,7 @@ When a tab shows a note it did not show before, the plugin looks up that note's 
 
 ## Status and privacy
 
-Version 0.1.0 is the first version and has no release yet: install it from source as above; see the [changelog](CHANGELOG.md). Tested on desktop (Linux); not tested on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
+Version 0.1.0 is the first version and has no release yet: install it from source as above; see the [changelog](CHANGELOG.md). It needs Obsidian 1.15.1 or later, the version it was tested on, on desktop (Linux); not tested on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
 
 No network access, no telemetry, no settings file. The plugin writes nothing.
 
