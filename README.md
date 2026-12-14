@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#get-started"><strong>Get started</strong></a> (from source; no release yet) · <a href="docs/how-it-works.md">How it works</a>
+  <a href="https://github.com/viggomeesters/obsidian-view-mode/releases/latest"><strong>Download the latest release</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a>
 </p>
 
 ## See it
@@ -32,11 +32,11 @@ Some notes are finished: a reference page, an archived mail, a log you only look
 
 ## Get started
 
-1. Clone this repository and build the plugin: `npm ci && npm run build`.
-2. Copy `main.js` and `manifest.json` to `<your vault>/.obsidian/plugins/view-mode/`.
+1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-view-mode/releases/latest).
+2. Put both in `<your vault>/.obsidian/plugins/view-mode/` (make the folder).
 3. In Obsidian 1.15.1 or later, turn on **View Mode** under *Settings → Community plugins* and add `obsidianUIMode: preview` to the frontmatter of a note.
 
-There are no settings and no commands. The key is case-sensitive and `preview` is the only value the plugin acts on.
+The plugin is not in the community directory, so it is installed by hand; to build it yourself, see [CONTRIBUTING.md](CONTRIBUTING.md). There are no settings and no commands. The key is case-sensitive and `preview` is the only value the plugin acts on.
 
 ## Under the hood
 
@@ -47,7 +47,7 @@ When a tab shows a note it did not show before, the plugin looks up that note's 
 
 ## Status and privacy
 
-Version 0.1.0 is the first version and has no release yet: install it from source as above; see the [changelog](CHANGELOG.md). It needs Obsidian 1.15.1 or later; tested on 1.15.1 on desktop (Linux), not on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
+The [changelog](CHANGELOG.md) lists what each release brings. It needs Obsidian 1.15.1 or later; tested on 1.15.1 on desktop (Linux), not on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
 
 No network access, no telemetry, no settings file. The plugin writes nothing.
 

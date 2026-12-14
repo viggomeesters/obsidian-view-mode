@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-The plugin has no release yet. Once it has, only the latest release is supported.
+Only the latest [release](https://github.com/viggomeesters/obsidian-view-mode/releases/latest) is supported. A fix lands on `main` first and ships in the next release.
 
 ## Reporting a vulnerability
 
