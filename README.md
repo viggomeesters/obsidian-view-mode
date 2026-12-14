@@ -47,7 +47,7 @@ When a tab shows a note it did not show before, the plugin looks up that note's 
 
 ## Status and privacy
 
-Version 0.1.0 is the first version and has no release yet: install it from source as above; see the [changelog](CHANGELOG.md). It needs Obsidian 1.15.1 or later, the version it was tested on, on desktop (Linux); not tested on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
+Version 0.1.0 is the first version and has no release yet: install it from source as above; see the [changelog](CHANGELOG.md). It needs Obsidian 1.15.1 or later; tested on 1.15.1 on desktop (Linux), not on mobile. It uses the same key and value as the *Force note view mode* plugin (`obsidian-view-mode-by-frontmatter`), so notes marked for that plugin work unchanged; its other values and options are deliberately not here.
 
 No network access, no telemetry, no settings file. The plugin writes nothing.
 

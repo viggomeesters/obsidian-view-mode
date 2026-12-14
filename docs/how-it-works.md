@@ -38,7 +38,7 @@ The plugin never sets a tab to editing. That is why an unmarked note opened from
 
 ## Requirements
 
-Obsidian 1.15.1 or later (`minAppVersion` in `manifest.json`). That is the version every case on this page was run on; older versions were never tried, so the plugin does not load there.
+Obsidian 1.15.1 or later (`minAppVersion` in `manifest.json`). That is the version every case on this page was run on; older versions were never tried, and the manifest tells Obsidian not to offer the plugin there.
 
 ## Cost
 
