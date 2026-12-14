@@ -36,6 +36,10 @@ The plugin never sets a tab to editing. That is why an unmarked note opened from
 - Reads: the frontmatter of notes in open tabs, from the metadata cache.
 - Never: reads a file, lists the vault or a folder, writes a note, stores settings, uses the network.
 
+## Requirements
+
+Obsidian 1.15.1 or later (`minAppVersion` in `manifest.json`). That is the version every case on this page was run on; older versions were never tried, and the manifest tells Obsidian not to offer the plugin there.
+
 ## Cost
 
 Measured on 13 December 2026 in a test vault with 8,145 notes, 7,063 of them marked (Obsidian 1.15.1, Linux):
