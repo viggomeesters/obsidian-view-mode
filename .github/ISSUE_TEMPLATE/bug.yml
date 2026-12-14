@@ -1,0 +1,24 @@
+name: Bug
+description: A marked note does not open in reading view, or another note is changed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: How you opened the note (link, quick switcher, file explorer, restart), what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: frontmatter
+    attributes:
+      label: Frontmatter of the note
+      description: The lines between the two `---` at the top of the note. Use invented values; do not paste private notes.
+      render: yaml
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: Plugin version (Settings → Community plugins), Obsidian version and your system.
+    validations:
+      required: true
