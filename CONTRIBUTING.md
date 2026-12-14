@@ -2,6 +2,10 @@
 
 Open an issue first for anything larger than a small fix, so we can agree on the approach. This plugin does one thing; requests for more values, settings or commands are out of scope.
 
+## Build
+
+`npm ci && npm run build` writes `main.js`; copy it with `manifest.json` to `<a test vault>/.obsidian/plugins/view-mode/`.
+
 ## Check
 
 One command runs everything a change must pass: the manifest and version rules, the build, the tests, the official Obsidian lint and a look at what ends up in `main.js`.

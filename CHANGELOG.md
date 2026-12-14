@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-14
+
+The first release.
+
 ### Added
 
 - Requires Obsidian 1.15.1 or later, the version the plugin was tested on (#5).
