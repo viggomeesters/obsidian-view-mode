@@ -29,4 +29,4 @@ Add a line under `[Unreleased]` in `CHANGELOG.md` for anything a user would noti
 
 ## Screenshot
 
-The image in `docs/images/` is a real capture from a test vault with a made-up note; see [docs/screenshots.md](docs/screenshots.md) to make it again.
+The screenshot `docs/images/reading-view.png` is a real capture from a test vault with a made-up note; the hero is a designed image. See [docs/screenshots.md](docs/screenshots.md) to make either again.

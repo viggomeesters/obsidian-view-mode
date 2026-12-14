@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="View Mode. Notes you mark for reading open in reading view. A note's source with the line obsidianUIMode: preview, and an arrow to the same note opened in reading view" width="100%">
+  <img src="docs/images/hero.png" alt="View Mode. Notes you mark for reading open in reading view. A note's source with the line obsidianUIMode: preview, and an arrow to the same note opened in reading view. A plugin for Obsidian" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a> · no release yet
+  <a href="#get-started"><strong>Get started</strong></a> (from source; no release yet) · <a href="docs/how-it-works.md">How it works</a>
 </p>
 
 ## See it
@@ -32,7 +32,7 @@ Some notes are finished: a reference page, an archived mail, a log you only look
 
 ## Get started
 
-1. Build the plugin: `npm ci && npm run build`.
+1. Clone this repository and build the plugin: `npm ci && npm run build`.
 2. Copy `main.js` and `manifest.json` to `<your vault>/.obsidian/plugins/view-mode/`.
 3. Turn on **View Mode** under *Settings → Community plugins* and add `obsidianUIMode: preview` to the frontmatter of a note.
 

@@ -14,7 +14,7 @@ The capture in the repository was made in Obsidian 1.15.1 with the default dark 
 
 ## Hero
 
-`docs/images/hero.png` is a designed image, not a capture. Its source is `docs/images/hero.svg`; the promise in it is the description in `manifest.json` and `package.json`. After editing the SVG, render it again:
+`docs/images/hero.png` is a designed image, not a capture. Its source is `docs/images/hero.svg`; the promise in it is the description in `manifest.json` and `package.json`. After editing the SVG, render it again with Chrome or any Chromium:
 
 ```bash
 google-chrome-stable --headless --hide-scrollbars --force-device-scale-factor=1 --screenshot=docs/images/hero.png --window-size=1280,640 "file://$PWD/docs/images/hero.svg"
