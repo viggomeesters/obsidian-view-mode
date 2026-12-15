@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/viggomeesters/obsidian-view-mode/releases/latest"><strong>Download the latest release</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a>
+  <a href="https://community.obsidian.md/plugins/view-mode"><strong>Get it in the Obsidian community directory</strong></a> · <a href="https://github.com/viggomeesters/obsidian-view-mode/releases/latest">Download the latest release</a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a>
 </p>
 
 ## See it
