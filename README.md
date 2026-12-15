@@ -32,11 +32,13 @@ Some notes are finished: a reference page, an archived mail, a log you only look
 
 ## Get started
 
-1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-view-mode/releases/latest).
-2. Put both in `<your vault>/.obsidian/plugins/view-mode/` (make the folder).
-3. In Obsidian 1.15.1 or later, turn on **View Mode** under *Settings → Community plugins* and add `obsidianUIMode: preview` to the frontmatter of a note.
+1. In Obsidian 1.15.1 or later, open *Settings → Community plugins*, turn on community plugins if they are off and choose **Browse**.
+2. Search for **View Mode** and choose **Install**, then **Enable**.
+3. Add `obsidianUIMode: preview` to the frontmatter of a note.
 
-The plugin is not in the community directory, so it is installed by hand; to build it yourself, see [CONTRIBUTING.md](CONTRIBUTING.md). There are no settings and no commands. The key is case-sensitive and `preview` is the only value the plugin acts on.
+The plugin is in Obsidian's [community directory](https://community.obsidian.md/plugins/view-mode), so updates arrive through Obsidian. To install it by hand instead, download `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-view-mode/releases/latest), put both in `<your vault>/.obsidian/plugins/view-mode/` (make the folder) and turn on **View Mode** under *Settings → Community plugins*; to build it yourself, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+There are no settings and no commands. The key is case-sensitive and `preview` is the only value the plugin acts on.
 
 ## Under the hood
 
